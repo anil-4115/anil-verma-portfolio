@@ -4,7 +4,7 @@
 
 A responsive, multi-page personal portfolio built entirely with HTML and CSS. It presents my software engineering background, selected projects, technical skills, certifications, and interests — with no JavaScript and no build step required.
 
-**Live website:** [anil-4115.github.io/anil-verma-portfolio](https://anil-verma-portfolio.vercel.app/)
+**Live website:** [anil-verma-portfolio.vercel.app](https://anil-verma-portfolio.vercel.app/)
 
 ---
 
@@ -21,7 +21,6 @@ This portfolio documents the projects, skills, and learning milestones I can cur
 - Light and dark theme toggle using pure CSS.
 - Project case studies with genuine application screenshots.
 - Certificate cards linked to the original certificate PDFs.
-- Résumé download link.
 - Custom `404.html` page.
 - CSS-powered interactions and animations that respect `prefers-reduced-motion`.
 
@@ -94,7 +93,6 @@ anil-verma-portfolio/
     │   ├── verified/       # Verified certificate PDFs
     │   ├── source-anthropic/
     │   └── source-other/
-    └── resume/             # Résumé PDF
 ```
 
 ## Run Locally
@@ -103,7 +101,7 @@ anil-verma-portfolio/
 2. Open the project folder.
 3. Double-click `index.html` — or serve it from any static file server.
 
-No package installation, build step, or configuration is required.
+No package installation, build step, or configuration is required. When editing the site, start with `css/style.css` for shared styling and use the individual HTML page for page content. Check desktop and mobile navigation after changing shared links.
 
 ## Publish to GitHub Pages
 
